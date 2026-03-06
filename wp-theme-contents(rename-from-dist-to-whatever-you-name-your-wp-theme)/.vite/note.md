@@ -1,0 +1,1 @@
+for privacy reasons, I won't be showing the manifest.json. build your own react app with the vite settings in the instructions and a manifest.json will be automatically generated in this directory

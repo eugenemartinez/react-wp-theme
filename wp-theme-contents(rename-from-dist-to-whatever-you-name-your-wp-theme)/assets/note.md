@@ -1,0 +1,1 @@
+for privacy reasons, I won't be showing the whole build asset files. build your own react app and treat this assets directory the same way as a regularly built react app assets directory

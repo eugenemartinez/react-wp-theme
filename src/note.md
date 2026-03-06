@@ -1,0 +1,1 @@
+for privacy reasons, I won't be showing my whole react source code. use your own react app and treat this src directory the same way as a regular react app
