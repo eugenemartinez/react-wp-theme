@@ -57,10 +57,12 @@ src/assets/
 8. `style.css` is required so WordPress recognizes the theme.
 9. Move or symlink the folder into:
    ```
-   ~/Local Sites/wp-theme/app/public/wp-content/themes
+   ~/Local Sites/site-name/app/public/wp-content/themes
    ```
    *(for local development)*
-10. Activate the theme in **WordPress → Appearance → Themes**.
+
+   - For deployed WordPress, simply zip the `dist` folder (with `index.php`, `functions.php`, `style.css`, and the built assets) and upload it via the WordPress admin or your hosting panel as a theme.
+11. Activate the theme in **WordPress → Appearance → Themes**.
 
 ---
 
